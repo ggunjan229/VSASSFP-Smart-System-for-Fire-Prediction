@@ -1,6 +1,6 @@
-# Tirupati Forest Fire Prediction & Spread Explorer
+# Vegetation and Spatial Analysis-based Smart System for Fire Prediction (VSASSFP)
 
-A runnable research and demonstration project integrating multi-source satellite remote sensing, classical machine learning classifiers, 2D U-Net deep learning spatial segmentation, and Cellular Automata (CA) fire propagation simulation for the Seshachalam Biosphere Reserve in the Tirupati region.
+VSASSFP is a vegetation and spatial analysis-based smart platform integrating multi-source satellite remote sensing, classical machine learning classifiers, 2D U-Net deep learning spatial segmentation, and Cellular Automata (CA) fire propagation simulation for the Seshachalam Biosphere Reserve in the Tirupati region.
 
 ## Dataset & Architecture
 
@@ -12,32 +12,6 @@ A runnable research and demonstration project integrating multi-source satellite
   - **Logistic Regression**: 91.70% Accuracy (0.89 F1-Score)
   - **U-Net Deep Learning**: 93.11% Accuracy (0.90 F1-Score)
 - **Cellular Automata (CA) Simulator**: Models directional fire propagation across 1, 3, 6, and 12-hour simulation horizons driven by slope inclination, wind azimuth vectors, and NDVI fuel density.
-
-## Quick Start (Windows / VS Code)
-
-1. Open the project folder containing `app.py` and `requirements.txt` in VS Code.
-2. Open **Terminal → New Terminal**, then create and activate a clean virtual environment:
-
-   ```powershell
-   py -3.11 -m venv .venv
-   .\.venv\Scripts\Activate.ps1
-   python -m pip install --upgrade pip
-   python -m pip install -r requirements.txt
-   ```
-
-3. Run the master training and evaluation pipeline to generate models and plots in `outputs/`:
-
-   ```powershell
-   python main.py
-   ```
-
-4. Launch the interactive Streamlit decision support web application:
-
-   ```powershell
-   python -m streamlit run app.py
-   ```
-
-5. Open the local URL printed in your terminal (typically `http://localhost:8501`) to explore the prediction dashboard, U-Net risk segmenter, CA spread simulator, and model performance. Press **Ctrl+C** to stop the server.
 
 ## Project Structure
 
@@ -55,6 +29,3 @@ outputs/
 data/                      Real Tirupati GEE dataset CSV
 requirements.txt           Pinned Python dependencies
 ```
-
-## Disclaimer
-This project is developed as a Major Project Dissertation (ES-452) for academic evaluation. While trained on real satellite data and validated against research benchmarks, operational deployment requires real-time meteorological IoT feeds and field validation.
