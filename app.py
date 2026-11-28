@@ -377,31 +377,6 @@ with tab_predict:
                 gauge.update_layout(height=220, margin={"l": 25, "r": 25, "t": 45, "b": 10, "pad": 0})
                 st.plotly_chart(gauge, use_container_width=True, config={"displayModeBar": False})
 
-            st.subheader("How the input values shifted this score (Exact Shapley)")
-            baseline = pd.DataFrame([overall_median[FEATURES].to_dict()], columns=FEATURES)
-            baseline_score, local_contributions = exact_reference_contributions(selected_model, sample, baseline)
-            base_col, current_col = st.columns(2)
-            base_col.metric("Median-input baseline score", f"{baseline_score:.1%}")
-            current_col.metric("Score for entered values", f"{probability:.1%}")
-
-            impact_rows = sorted(local_contributions.items(), key=lambda item: abs(item[1]))
-            impact_labels = [FEATURE_LABELS[name] for name, _ in impact_rows]
-            impact_values = [value * 100 for _, value in impact_rows]
-            impact_colors = ["#26734d" if value >= 0 else "#3478a8" for value in impact_values]
-
-            impact_fig = go.Figure(go.Bar(
-                x=impact_values, y=impact_labels, orientation="h",
-                marker_color=impact_colors, text=[f"{value:+.1f} pp" for value in impact_values],
-                textposition="outside", hovertemplate="%{y}<br>Score shift: %{x:+.2f} percentage points<extra></extra>",
-            ))
-            impact_fig.add_vline(x=0, line_color="#53665b", line_width=1)
-            impact_fig.update_layout(
-                title="Per-input Shapley contribution relative to median baseline",
-                xaxis_title="Change in fire score (percentage points)",
-                yaxis_title="Input feature", height=420,
-                margin={"l": 20, "r": 50, "t": 55, "b": 40}, showlegend=False,
-            )
-            st.plotly_chart(impact_fig, use_container_width=True, config={"displayModeBar": False})
 
 with tab_overview:
     st.markdown(
