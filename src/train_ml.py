@@ -205,5 +205,5 @@ def train_and_evaluate_ml(X_raw, X_scaled, y, feature_names, output_dir="outputs
   results_df = pd.DataFrame(results_summary)
   print("\n=== TABULAR ML MODEL RESULTS ===")
   print(results_df.to_string(index=False))
-  results_df.to_csv(os.path.join(output_dir, "ml_benchmark_results.csv"), index=False)
+  results_df.to_csv(os.path.join(output_dir, "ml_results.csv"), index=False)
   return results_df

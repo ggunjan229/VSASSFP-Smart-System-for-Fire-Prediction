@@ -106,7 +106,7 @@ st.markdown(
 DATA_PATH = os.path.join("data", "tirupati_real_fire_dataset_2026.csv")
 MODELS_DIR = os.path.join("outputs", "models")
 PLOTS_DIR = os.path.join("outputs", "plots")
-METRICS_CSV_PATH = os.path.join("outputs", "ml_benchmark_results.csv")
+METRICS_CSV_PATH = os.path.join("outputs", "ml_results.csv")
 
 FEATURES = [
     "NDVI",

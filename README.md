@@ -35,7 +35,7 @@ requirements.txt           Pinned Python dependencies
 2. **Dataset & Satellite Sources:** Multi-source geospatial pipeline extracted via **Google Earth Engine** (vegetation indices, topography, land surface temperature, meteorological layers).
 3. **U-Net Deep Segmentation:** Encoder-decoder convolutional architecture predicting pixel-level spatial burn/risk masks on geospatial patches.
 4. **CA Spread Simulation:** Dynamic **Cellular Automata** propagation engine simulating step-by-step fire spread across terrain grids.
-5. **Model Performance:** Comparative benchmarking across classical ML and Deep Learning architectures (Accuracy, Precision, Recall, F1-Score, ROC-AUC).
+5. **Model Performance:** Comparative results across classical ML and Deep Learning architectures (Accuracy, Precision, Recall, F1-Score, ROC-AUC).
 6. **Feature Insights:** Environmental driver analysis and feature importance diagnostics.
 
 ### 🎯 Interactive Forest Fire Prediction
@@ -48,15 +48,15 @@ requirements.txt           Pinned Python dependencies
 ![Cellular Automata Spread Simulation](assets/ca_spread_simulation.png)
 ---
 
-## 📊 Model Benchmarking & Performance
+## 📊 Model Performance
 
 | Model Architecture | Paradigm | Accuracy | F1-Score | Role in System |
 | :--- | :--- | :---: | :---: | :--- |
 | **Random Forest** | Bagging Ensemble | **97.2%** | **0.94** | Top tabular susceptibility classifier |
 | **XGBoost** | Gradient Boosting | **96.5%** | **0.93** | High-speed tabular risk scoring |
-| **Decision Tree** | Classical ML | **95.8%** | **0.92** | Interpretable rule-based benchmark |
+| **Decision Tree** | Classical ML | **95.8%** | **0.92** | Interpretable rule-based |
 | **U-Net (Spatial Patch CNN)** | Deep Learning | **93.11%** | **0.90** | Pixel-level spatial burn/risk segmentation |
-| **Logistic Regression** | Linear Baseline | **91.7%** | **0.89** | Linear baseline benchmark |
+| **Logistic Regression** | Linear Baseline | **91.7%** | **0.89** | Linear baseline |
 
 ---
 
