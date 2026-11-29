@@ -451,9 +451,7 @@ with tab_unet:
         c_u1, c_u2 = st.columns(2)
         unet_cm_path = os.path.join(PLOTS_DIR, "unet_confusion_matrix.png")
         unet_loss_path = os.path.join(PLOTS_DIR, "unet_training_loss.png")
-        if os.path.exists(unet_cm_path):
-            c_u1.image(unet_cm_path, caption="U-Net Spatial Classification Confusion Matrix", use_container_width=True)
-        
+    
     else:
         st.info("Run `python main.py` first to train the U-Net segmentation model.")
 
