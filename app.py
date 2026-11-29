@@ -415,17 +415,7 @@ with tab_overview:
         st.plotly_chart(plot, use_container_width=True)
 
     with right:
-        st.subheader("MODIS BurnDate Day-of-Year (DOY) Distribution")
-        if "MODIS_BurnDate_DOY" in df.columns:
-            burned_doy = df[df["MODIS_BurnDate_DOY"] > 0]["MODIS_BurnDate_DOY"]
-            doy_fig = go.Figure(go.Histogram(x=burned_doy, nbinsx=25, marker_color="#e56e33"))
-            doy_fig.update_layout(
-                height=210, margin={"l": 10, "r": 10, "t": 30, "b": 20},
-                title="Historical Fire Detection Julian Day (DOY)",
-                xaxis_title="Day of Year (1–365)", yaxis_title="Fire Pixels"
-            )
-            st.plotly_chart(doy_fig, use_container_width=True, config={"displayModeBar": False})
-
+        
         corr_path = os.path.join(PLOTS_DIR, "correlation_matrix.png")
         if os.path.exists(corr_path):
             st.image(corr_path, caption="Environmental Factor Correlation Heatmap", use_container_width=True)
@@ -463,8 +453,7 @@ with tab_unet:
         unet_loss_path = os.path.join(PLOTS_DIR, "unet_training_loss.png")
         if os.path.exists(unet_cm_path):
             c_u1.image(unet_cm_path, caption="U-Net Spatial Classification Confusion Matrix", use_container_width=True)
-        if os.path.exists(unet_loss_path):
-            c_u2.image(unet_loss_path, caption="U-Net Hybrid Dice + BCE Loss Convergence", use_container_width=True)
+        
     else:
         st.info("Run `python main.py` first to train the U-Net segmentation model.")
 
@@ -540,8 +529,7 @@ with tab_models:
     roc_ml_path = os.path.join(PLOTS_DIR, "ml_roc_curves.png")
     if os.path.exists(cm_ml_path):
         c_img1.image(cm_ml_path, caption="Tabular ML Confusion Matrices (5-Fold CV)", use_container_width=True)
-    if os.path.exists(roc_ml_path):
-        c_img2.image(roc_ml_path, caption="ROC-AUC Curves Comparison", use_container_width=True)
+
 
 with tab_features:
     st.subheader("Feature meanings and model relevance")
