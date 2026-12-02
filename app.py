@@ -18,29 +18,29 @@ st.set_page_config(
 st.markdown(
     """
 <style>
-.stApp {background: #f4f7f3; color:#15251d !important}
+.stApp {background: #f4f7f3; color:#15251d  }
 
 /* Apply dark text cleanly across standard body elements */
 .stApp h2, .stApp h3, .stApp h4, .stApp label {
-    color: #15251d !important;
+    color: #15251d  ;
 }
 
-/* Hero Banner - Forced pure white title and subtitle */
+/* Hero Banner */
 .hero {
     padding: 1.5rem 1.7rem;
     border-radius: 18px;
     background: linear-gradient(120deg, #123b2b, #28734d);
     margin-bottom: 1rem;
 }
-.hero h1, .hero h1 * {
-    color: #ffffff !important;
+.hero h1, h3, .hero h1 * {
+    color: #ffffff ;
     margin: 0;
 }
 .hero p, .hero p * {
-    color: #ffffff !important;
-    opacity: 1 !important;
-    font-weight: 500 !important;
-    margin: .4rem 0 0 !important;
+    color: #ffffff ;
+    opacity: 1 ;
+    font-weight: 500 ;
+    margin: .4rem 0 0 ;
 }
 
 /* Keep Primary Submit Button ("Estimate fire occurrence") text crisp white */
@@ -49,21 +49,21 @@ st.markdown(
 .stApp button[kind="primary"] span,
 .stApp [data-testid="stFormSubmitButton"] button,
 .stApp [data-testid="stFormSubmitButton"] button p {
-    background-color: #1e5c3e !important;
-    color: #ffffff !important;
-    border: none !important;
+    background-color: #1e5c3e  ;
+    color: #ffffff  ;
+    border: none  ;
 }
 
 /* Style secondary preset buttons cleanly */
 .stApp button[kind="secondary"] {
-    background-color: #ffffff !important;
-    border: 1px solid #c3dac9 !important;
+    background-color: #ffffff  ;
+    border: 1px solid #c3dac9  ;
 }
 .stApp button[kind="secondary"] p {
-    color: #173a2a !important;
+    color: #173a2a  ;
 }
 
-.source-badge {display:inline-block;background:#e3efe6;color:#173a2a !important;padding:4px 10px;border-radius:12px;font-size:0.85rem;font-weight:600;margin-right:6px;margin-bottom:6px;border:1px solid #c3dac9}
+.source-badge {display:inline-block;background:#e3efe6;color:#173a2a  ;padding:4px 10px;border-radius:12px;font-size:0.85rem;font-weight:600;margin-right:6px;margin-bottom:6px;border:1px solid #c3dac9}
 
 /* Fix radio button options, metric numbers, metric labels, and captions */
 .stApp [data-testid="stWidgetLabel"] p,
@@ -76,8 +76,8 @@ st.markdown(
 .stApp [data-testid="stMetricLabel"] p,
 .stApp [data-testid="stCaptionContainer"] p,
 .stApp [data-testid="stMarkdownContainer"] p {
-    color: #15251d !important;
-    opacity: 1 !important;
+    color: #15251d  ;
+    opacity: 1  ;
 }
 
 /* Style metric cards cleanly */
@@ -90,9 +90,9 @@ st.markdown(
 
 /* Fix tab colors */
 .stApp button[data-baseweb="tab"] p,
-.stApp button[data-baseweb="tab"] span {color:#385548 !important; opacity:1 !important}
+.stApp button[data-baseweb="tab"] span {color:#385548  ; opacity:1  }
 .stApp button[data-baseweb="tab"][aria-selected="true"] p,
-.stApp button[data-baseweb="tab"][aria-selected="true"] span {color:#b93824 !important; font-weight:700 !important; opacity:1 !important}
+.stApp button[data-baseweb="tab"][aria-selected="true"] span {color:#b93824  ; font-weight:700  ; opacity:1  }
 .result-card {padding:1rem 1.2rem;border:1px solid #d6e2d7;border-radius:12px;background:#fff}
 </style>
 <div class="hero">
