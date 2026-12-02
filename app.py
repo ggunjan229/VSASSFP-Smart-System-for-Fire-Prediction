@@ -96,8 +96,8 @@ st.markdown(
 .result-card {padding:1rem 1.2rem;border:1px solid #d6e2d7;border-radius:12px;background:#fff}
 </style>
 <div class="hero">
-  <h1>🌿 VSASSFP </h1>
-  <p>Multi-Source Google Earth Engine Dataset · Machine Learning Susceptibility · U-Net Deep Spatial Segmentation · Cellular Automata Spread Simulation</p>
+  <h1>🌿  VSASSFP - Vegetation and Spatial Analysis-based Smart System for Fire Prediction </h1>
+  <h3>Multi-Source Google Earth Engine Dataset · Machine Learning Susceptibility · U-Net Deep Spatial Segmentation · Cellular Automata Spread Simulation</h3>
 </div>
 """,
     unsafe_allow_html=True,
