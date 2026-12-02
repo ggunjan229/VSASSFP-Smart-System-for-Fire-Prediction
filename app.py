@@ -36,6 +36,10 @@ st.markdown(
     color: #ffffff ;
     margin: 0;
 }
+.hero h4, .hero h4 * {
+    color: #ffffff ;
+    margin: 0;
+}
 .hero p, .hero p * {
     color: #ffffff ;
     opacity: 1 ;
@@ -97,7 +101,7 @@ st.markdown(
 </style>
 <div class="hero">
   <h1>🌿  VSASSFP - Vegetation and Spatial Analysis-based Smart System for Fire Prediction </h1>
-  <h1>Multi-Source Google Earth Engine Dataset · Machine Learning Susceptibility · U-Net Deep Spatial Segmentation · Cellular Automata Spread Simulation</h1>
+  <h4>Multi-Source Google Earth Engine Dataset · Machine Learning Susceptibility · U-Net Deep Spatial Segmentation · Cellular Automata Spread Simulation</h4>
 </div>
 """,
     unsafe_allow_html=True,
